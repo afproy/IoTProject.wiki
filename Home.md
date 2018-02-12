@@ -1,0 +1,8 @@
+# Welcome to the IoTProject wiki!
+
+Hi guys! Welcome to the wiki page of our project. Three main sections for this wiki:
+* [[Introduction | https://github.com/afproy/IoTProject/wiki/Introduction]]: where there are some explanations regarding the different folders, how to run our platform and the workflow
+* [[The project | https://github.com/afproy/IoTProject/wiki/The-project]]: where there will be some more detailed explanations of the implementation
+* [[Results | https://github.com/afproy/IoTProject/wiki/Evolution]]: where we will talk about some of the evolution perspectives for out IoT platform
+
+
