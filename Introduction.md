@@ -29,7 +29,19 @@ In this context, we have identified 8 actors that are defined as follow:
 
 ## The different folders and what they contain
 
-To be updated once we will start uploading files to the repo.
+### docs/
+
+This folder contains the useful documentations to our project:
+* our proposal
+* the project guidelines
+
+### src/
+
+This folder will contain our source code:
+* src/postprocess/: contains the source code of our two postprocess engines
+  * src/postprocess/py_pp/: contains the source code of the python postprocess engine
+  * src/postprocess/ts_pp/: contains the source code of the ThingSpeak postprocess engine
+
 
 ## The workflow
 
