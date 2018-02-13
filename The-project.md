@@ -31,6 +31,23 @@ It needs to know:
 
 The microservice should restrict itself to dividing the city into a grid, mapping the users on the grid at all times, and if in a cell of the grid there are more than a certain number of users with their umbrella open, notify the Telegram bot so that it can notify the users by sending them a message.
 
+4. API
+
+The microservice will be developed in an OOP approach, therefore it will exhibit the following classes:
+* **PyPPEMQTT**: MQTT Subscriber, subscribes to the broker to get information about the umbrellas
+* **User**: represents a user, a user is defined by his chat_ID _(from Telegram)_ and his location _(also provided by Telegram)_. It has an umbrella.
+* **Umbrella**: represents the umbrella of a user, can be open or closed
+* **City**: represents a city, is defined by two points: one in the left-upper hand corner of the map of the city, one in the right-bottom hand corner of the map of the city. Based on these coordinates it creates a grid composed of cells of size N*M _(N and M being determined by the size of the city, calculated once we have the first two coordinates)_. A **City** is composed of **Users**. **City** will provide a way to **PyPPEMQTT** to update the position of the users. **City** will then decide how to notify the Telegram bot _(to be defined)_
+
+5. Topic names
+
+I suggest topic names along these lines:
+* city/users/user_ID/location: location of the user with ID: user_ID
+* city/users/user_ID/umbrella/(temperature | humidity | state): temperature around the umbrella, humidity around the umbrella, its state open or closed
+
+Up for debate :smile:
+
+6. JSON format
 
 
 ### Freeboard
