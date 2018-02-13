@@ -45,10 +45,19 @@ I suggest topic names along these lines:
 * city/users/user_ID/location: location of the user with ID: user_ID
 * city/users/user_ID/umbrella/(temperature | humidity | state): temperature around the umbrella, humidity around the umbrella, its state open or closed
 
-Up for debate :smile:
-
 6. JSON format
 
+Format suggestion:
+* location: {"lontitude": _value_, "longitude": "_value_", "timestamp": "_value_"}
+* temperature: {"temperature": _value_, "unit": "_value_", "timestamp": "_value_"}
+* humidity: {"humidity": _value_, "unit": "_value_", "timestamp": "_value_"}
+* state: {"state": "_value_", "timestamp": "_value_"} 
+
+7. Communication with Telegram
+
+Using REST over HTTPS to make requests to the Telegram Bot, principally using **GET** and **POST**. This could allow us to notify the bot so that it can then send a notification to the corresponding user. This [link](https://core.telegram.org/bots/api#making-requests) points to the part of the API of Telegram that deals with it.
+
+The payload has to be a JSON and it could be something like this: {"action": "notify", "user_ID": "chat_ID"}, since the **chat_ID** identifies the user in Telegram.
 
 ### Freeboard
 
