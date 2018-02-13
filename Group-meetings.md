@@ -25,7 +25,7 @@ A natural repartition of the work is to follow the different actors/components w
 
 * Message broker + Raspberry PI connector + Catalogs: :green_apple: **Alexandru** :green_apple:
 * Freeboard: :green_apple: **Johanna** :green_apple:
-* Thingspeak + Thingspeak: :pizza: **Luca** :pizza:
+* Thingspeak + Thingspeak adaptor: :pizza: **Luca** :pizza:
 * Python postprocess engine + Telegram: :pizza: **Alexandre & Louise** :pizza:
 
 Teams:
