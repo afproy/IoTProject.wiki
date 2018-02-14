@@ -48,7 +48,7 @@ I suggest topic names along these lines:
 6. JSON format
 
 Format suggestion:
-* location: {"lontitude": _value_, "longitude": "_value_", "timestamp": "_value_"}
+* location: {"latitude": _value_, "longitude": "_value_", "timestamp": "_value_"}
 * temperature: {"temperature": _value_, "unit": "_value_", "timestamp": "_value_"}
 * humidity: {"humidity": _value_, "unit": "_value_", "timestamp": "_value_"}
 * state: {"state": "_value_", "timestamp": "_value_"} 
