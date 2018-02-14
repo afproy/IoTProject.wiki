@@ -39,7 +39,7 @@ Let's each write what we are ready to commit to the team:
 * :pizza: **Alexandre** :pizza:: I commit to working 8h a day on the IoT project this upcoming week, 8h a day on Monday, Tuesday, Thursday of the next week, 4h on Wednesday and 6h on Friday, and 8h a day on Monday and Tuesday of the last week. Wednesday, 21st Feb., I have an exam at 2 pm and want to be able to revise for it on the morning. Friday, 23rd Feb., I am flying to London and flying back on Monday, 26th Feb., in the morning. You can count on me to help you out with your tasks as well as to give some Git tutos if you feel like that would be helpful for you, so don't hesitate to reach out! :muscle:
 * :pizza: **Louise** :pizza:: This week I will not be able to work so much on the project since I have a lot of work here, but I have holidays next week so I will be able to work more starting from saturday! 
 * :green_apple: **Alexandru** :green_apple::
-* :green_apple: **Johanna** :green_apple::
+* :green_apple: **Johanna** :green_apple:: I commit to work 4-6h a day this week until Friday and the week after until Wednesday. After that I will have to update my commitment depending on my other project. I will be gone the from Friday, 16th, at 5 pm until Sunday night. 
 
 
 
