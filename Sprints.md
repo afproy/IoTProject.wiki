@@ -16,12 +16,23 @@
 4. :green_apple: **Message broker + Raspberry PI connector + Catalogs** :green_apple::
 
 ### Day #2:
-1. :pizza: **Python PP Engine + Telegram** :pizza::
+1. :pizza: **Python PP Engine + Telegram**, edit by Alexandre :pizza::
+
+* Postprocess:
+  * implemented MQTT subscriber
+  * started to implement hierarchy of classes for the postprocess engine to try out the MQTT subscriber
+  * tested the implementation and it is working
+
+* Freeboard:
+  * Looked into Freeboard with Johanna, the tool is not very well documented and though it offers the possibility to add plugins both for the data sources and for the data representation it might be too complicated for the purposes of this project, up for debate. A possible development would be to develop two plugins based on the ones we were provided for lab 2:
+    * one for the data source: that would poll the URL provided by ThingSpeak, therefore, providing the link as a possible data source
+    * one for the data representation: that would implement a sort of "placeholder" for an <iframe ...> </iframe> to display the data source
+  * This could be a possible idea and would depend on how comfy Johanna is with this idea. Otherwise I think a simpler solution would be to develop our own dashboard with just the placeholders we want but to make this responsive might imply to look into web technologies and potentially implement things that would be similar to the plugins for Freeboard.
 
 2. :green_apple: **Freeboard**, edit by Johanna :green_apple::
 * researched how to feed data from Thingspeak into Freeboard
-* researched how to exploit Restful cherrypy for Freeboard. During this AlexE and I discovered that the '0.0.0.0' Port does not seem to actually deploy our server publicly. That means we cannot access the address and it's features from a different computer
-* Alex looked into Dweet.io as a datasource. It is a kind of a Broker. Next step will be to try, if we can feed Thingspeak graphs through Dweet. Otherwise we will have to look for different possibilities including possibly eliminating Freeboard from our project structure.
+* researched how to exploit Restful cherrypy for Freeboard. During this Alexandre and I discovered that the '0.0.0.0' Port does not seem to actually deploy our server publicly. That means we cannot access the address and it's features from a different computer
+* Alexandre looked into Dweet.io as a datasource. It is a kind of a Broker. Next step will be to try, if we can feed Thingspeak graphs through Dweet. Otherwise we will have to look for different possibilities including possibly eliminating Freeboard from our project structure.
 
 3. :pizza: **Thingspeak** :pizza::
 
