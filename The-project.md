@@ -41,17 +41,19 @@ The microservice will be developed in an OOP approach, therefore it will exhibit
 
 5. Topic names
 
-I suggest topic names along these lines:
-* city/users/user_ID/location: location of the user with ID: user_ID
-* city/users/user_ID/umbrella/(temperature | humidity | state): temperature around the umbrella, humidity around the umbrella, its state open or closed
+I suggest topics along these lines:
+* /city/notifications/umbrellaID: for the rain warnings, in the messages will be needed the following information grouped together, user *chat_ID*, its location and the state of the umbrella
+* city/umbrellas/umbrellaID/(location | temperature | humidity | status): temperature around the umbrella, humidity around the umbrella, its state, open or closed
 
 6. JSON format
 
 Format suggestion:
-* location: {"latitude": _value_, "longitude": "_value_", "timestamp": "_value_"}
-* temperature: {"temperature": _value_, "unit": "_value_", "timestamp": "_value_"}
-* humidity: {"humidity": _value_, "unit": "_value_", "timestamp": "_value_"}
-* state: {"state": "_value_", "timestamp": "_value_"} 
+* for the messages under /city/notifications/umbrellaID: {"chat_ID": _ID_, "location": {"latitude": _lat_, "longitude": _long_}, "status": "_s_", "timestamp": "_ts_"}
+* for the messages under city/umbrellas/umbrellaID/
+  * under location/: {"latitude": _lat_, "longitude": _long_, "timestamp": "_ts_"}
+  * under temperature/: {"value": _v_, "unit": "_u_", "timestamp": "_ts_"}
+  * under humidity/: {"value": _v_, "unit": "_u_", "timestamp": "_ts_"}
+  * under status/: {"value": "_v_", "timestamp": "_ts_"} 
 
 7. Communication with Telegram
 
