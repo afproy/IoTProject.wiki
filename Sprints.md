@@ -22,6 +22,7 @@
   * implemented MQTT subscriber
   * started to implement hierarchy of classes for the postprocess engine to try out the MQTT subscriber
   * tested the implementation and it is working
+  * modified topics and JSON format
 
 * Freeboard:
   * Looked into Freeboard with Johanna, the tool is not very well documented and though it offers the possibility to add plugins both for the data sources and for the data representation it might be too complicated for the purposes of this project, up for debate. A possible development would be to develop two plugins based on the ones we were provided for lab 2:
