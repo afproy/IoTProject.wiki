@@ -35,9 +35,20 @@ The microservice should restrict itself to dividing the city into a grid, mappin
 
 The microservice will be developed in an OOP approach, therefore it will exhibit the following classes:
 * **PyPPEMQTT**: MQTT Subscriber, subscribes to the broker to get information about the umbrellas
-* **User**: represents a user, a user is defined by his chat_ID _(from Telegram)_ and his location _(also provided by Telegram)_. It has an umbrella.
-* **Umbrella**: represents the umbrella of a user, can be open or closed
-* **City**: represents a city, is defined by two points: one in the left-upper hand corner of the map of the city, one in the right-bottom hand corner of the map of the city. Based on these coordinates it creates a grid composed of cells of size N*M _(N and M being determined by the size of the city, calculated once we have the first two coordinates)_. A **City** is composed of **Users**. **City** will provide a way to **PyPPEMQTT** to update the position of the users. **City** will then decide how to notify the Telegram bot _(to be defined)_
+* **CityManager**: main class, it is the one holding the MQTT client and which gets notified when the client receives the _on_message()_ callbacks. It commands the city to update the position of its users and in return knows when to send notifications to the Telegram bot.
+* **User**: represents a user, a user is defined by his chat_ID _(from Telegram)_ and his location _(also provided by Telegram)_. It also has the status of its umbrella, open or closed.
+* **Settlement**: superclass representing a settlement _(geographical area)_ of human beings, defined by two points: one in the left-upper hand corner of the map of the city, one in the right-bottom hand corner of the map of the settlement. Provides a way to check whether a pair of coordinates belongs to it through its method _isWithin()_.
+* **City**: represents a city, inherits from **Settlement**. Based on the coordinates of its two defining points it creates a grid composed of N*N **Neighborhoods** _(N being chosen arbitrarily depending on the degree of granularity wanted)_. A **City** has a mapping between its users **Users** and its **Neighborhoods**. **City** provides a way to **CityManager** to update the position of the users and at the same time to retrieve the list of users to notify at each update.
+* **Neighborhood**: represents a neighborhood of the city within the grid, maintains two sets, the set of the users present in the neighborhood with their umbrella closed and one with the ones with their umbrella opened. This is how it is able to detect when the number of open umbrellas go beyond a certain threshold and therefore when to notify the **CityManager**.
+* **NotWithinAreaException**: aims to be raised in case the location of the user is not within the city that is managed, for the moment when raised it is caught and just logged, but it can be changed in the future.
+
+Main script:
+* PyPPEngine: instantiates a **CityManager**, starts it and subscribes to the notifications topic and then runs indefinitely.
+
+Emulation of the users and testing:
+* **MyPublisher**: implements a simple MQTT publisher.
+* **TestPublisher1**: a simple test that aims at verifying the connection to the broker of our subscriber is operational and that it receives the messages correctly.
+* **TestPublisher2**: a slightly more advanced test that lets you choose between 6 different scenarios total involving 3 different users. It is designed to play with the update of the position of the users and see if it knows when to send notifications.
 
 5. Topic names
 
