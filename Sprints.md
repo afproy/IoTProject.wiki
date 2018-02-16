@@ -51,6 +51,7 @@
   * sending notifications: a list of users to warn is returned to the **CityManager** which then can send notifications to the Telegram bot, for now, and as the Telegram bot is not implemented yet it just prints on the terminal that a notification is being sent.
 
 2. :green_apple: **Freeboard**, edit by Johanna :green_apple::
+* started implementing a datasource plugin that makes it possible to get html from the thingspeak link. I did not completely succeed, since the datasource was shown but didn't update the given link
 
 3. :pizza: **Thingspeak** :pizza::
 
@@ -64,6 +65,8 @@
   * this delay pushed me to finish the sprint on Friday morning instead of Thursday night.
 
 2. :green_apple: **Freeboard**, edit by Johanna :green_apple::
+*implementation of the datasource plugin works now. The datasource does get the html of the thingspeak link. However the widget does not display it as a graph. For sprint 2 I suggest that Louise looks into the reason why it does not display the right thing and if maybe a special widget plugin is needed as well. Additionally I will have to figure out how we can male our freeboard available on our server and how we can save updates (or are they not necessary?)
+*I will be gone for the weekend and resume my work on Monday.
 
 3. :pizza: **Thingspeak** :pizza::
 
