@@ -73,6 +73,11 @@ Using REST over HTTPS to make requests to the Telegram Bot, principally using **
 The payload has to be a JSON and it could be something like this: {"action": "notify", "user_ID": "chat_ID"}, since the **chat_ID** identifies the user in Telegram.
 
 ### Freeboard
+1. How does it work?
+Freeboard consists of two main parts: the datasources and the widgets. The datasources determine where we pull our data from, how often the data is updated and how the data is distributed. The widgets implement the way of depicting the data and specify how to handle the given data format. The widgets and datasources are defined in plugins.
+2. What do we have to do? (Probably)
+* We will have to program a plugin for a new datasource, that gets information from thingspeak. In addition to that there might be the necessity for a widget plugin to depict the received data in the correct way.
+*We will need to find a way how to make our freeboard available on our server and how to update it.
 
 ### Telegram Bot
 
