@@ -74,6 +74,46 @@
 
 ## Sprint 2: Implementation of the final version
 
+### Day #1:
+
+1. :pizza: **Telegram**, edit by Alexandre :pizza::
+
+2. :green_apple: **Freeboard** :green_apple::
+
+3. :pizza: **Thingspeak** :pizza::
+
+4. :green_apple: **Message broker + Raspberry PI connector + Catalogs** :green_apple::
+
+### Day #2:
+
+1. :pizza: **Telegram**, edit by Alexandre :pizza::
+
+2. :green_apple: **Freeboard** :green_apple::
+
+3. :pizza: **Thingspeak** :pizza::
+
+4. :green_apple: **Message broker + Raspberry PI connector + Catalogs** :green_apple::
+
+### Day #3:
+
+1. :pizza: **Telegram**, edit by Alexandre :pizza::
+
+2. :green_apple: **Freeboard** :green_apple::
+
+3. :pizza: **Thingspeak** :pizza::
+
+4. :green_apple: **Message broker + Raspberry PI connector + Catalogs** :green_apple::
+
+### Conclusion:
+
+1. :pizza: **Telegram**, edit by Alexandre :pizza::
+
+2. :green_apple: **Freeboard** :green_apple::
+
+3. :pizza: **Thingspeak** :pizza::
+
+4. :green_apple: **Message broker + Raspberry PI connector + Catalogs** :green_apple::
+
 ## Sprint 3: shooting the videos :movie_camera: 
 
 ## Sprint 4: preparing the oral discussion :confetti_ball: 
