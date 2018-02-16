@@ -41,7 +41,33 @@
 
 ### Day #3:
 
+1. :pizza: **Python PP Engine + Telegram**, edit by Alexandre :pizza::
+
+* implemented step 4 of the Python postprocess engine:
+  * acting on _on_message()_ callbacks: by calling **CityManager**'s method _notify()_ which in turns call the _updateUser()_ method on its attribute **City**, this has for effect to update, if necessary the position of the user on the map and to check whether notifications need to be sent.
+  * turning Turin's map into a grid of *Neighborhoods*: when an instance of **CityManager** is created it instantiates its attribute **City** which is the city that it manages. This instantiation has for effect to create from two points a grid of n*n **Neighborhoods**. The position of the users will be mapped on these arbitrary neighborhoods to be able to send them notifications when necessary.
+  * updating the user's location: **City**'s method _updateUser()_ updates the position of the users within the grid.
+  * determining when to send notifications: while updating the position of the users, the **Neighborhoods** monitor themselves and are able to determine when to send a notification to the users whose umbrella is closed when the number of open umbrellas exceeds a certain threshold.
+  * sending notifications: a list of users to warn is returned to the **CityManager** which then can send notifications to the Telegram bot, for now, and as the Telegram bot is not implemented yet it just prints on the terminal that a notification is being sent.
+
+2. :green_apple: **Freeboard**, edit by Johanna :green_apple::
+
+3. :pizza: **Thingspeak** :pizza::
+
+4. :green_apple: **Message broker + Raspberry PI connector + Catalogs** :green_apple::
+
 ### Conclusion:
+
+1. :pizza: **Python PP Engine + Telegram**, edit by Alexandre :pizza::
+  * implementation tested manually and seem fully operational, waiting to be tested under real conditions.
+  * implementation was delayed for different reasons _(mainly resolving issues on Freeboard and ThingSpeak)_, the implementation of the actual mechanism to send notifications to the Telegram bot and the implementation of the bot will be part of the next sprint.
+  * this delay pushed me to finish the sprint on Friday morning instead of Thursday night.
+
+2. :green_apple: **Freeboard**, edit by Johanna :green_apple::
+
+3. :pizza: **Thingspeak** :pizza::
+
+4. :green_apple: **Message broker + Raspberry PI connector + Catalogs** :green_apple::
 
 ## Sprint 2: Implementation of the final version
 
