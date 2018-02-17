@@ -83,7 +83,16 @@ Freeboard consists of two main parts: the datasources and the widgets. The datas
 * We will have to program a plugin for a new datasource, that gets information from ThingSpeak. In addition to that, there might be the necessity for a widget plugin to depict the received data in the correct way.
 * We will need to find a way on how to make our Freeboard available on our server and how to update it.
 
-### Telegram Bot
+### RainBot :rainbow::umbrella:: our Telegram bot
+
+1. Naming and creation
+
+Our bot has been created with the help of the **BotFather**. Its name is _RainBot_ and its username, with which you can find it on Telegram, is _TheRainBot_.
+
+2. The implementation of **RainBot**
+
+To be continued...
 
 ## How they work together
+
 ## How to run it
