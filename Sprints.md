@@ -78,7 +78,7 @@
 
 1. :pizza: **Telegram**, edit by Alexandre :pizza::
 
-2. :green_apple: **Freeboard**, edit by Louise :green_apple:: I searched how to display the graph from Thingspeak, but I don't think it's possible because Freeboard is made to retrieve the data and process it himself, so the only thing I could do is take the JSON of the data sent on Thingspeak and plot the graph on Freeboard. I talked about it with Alexandre and maybe we should drop out Thingspeak and send the data directly to Freeboard. Alexandre found a plugin to plot nice graphs, I tried it and it worked well. I also made a CherryPy server and I managed to get the page on my phone, which was on the same Wi-Fi.
+2. :green_apple: **Freeboard**, edit by Louise :green_apple:: I searched how to display the graph from Thingspeak, but I don't think it's possible because Freeboard is made to retrieve the data and process it himself, so the only thing I could do is take the JSON of the data sent on Thingspeak and plot the graph on Freeboard. I talked about it with Alexandre and maybe we should drop out Thingspeak and send the data directly to Freeboard. Alexandre found a plugin to plot nice graphs, I tried it and it worked well. I also made a CherryPy server and I managed to get the page on my phone, which was on the same Wi-Fi and using the local ip address of my computer. The server is not finished because it doesn't display well, I think the problem comes from the static routes to get the css file but I didn't manage to make it work properly.
 
 3. :pizza: **Thingspeak** :pizza::
 
