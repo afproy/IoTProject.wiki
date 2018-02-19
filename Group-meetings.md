@@ -41,6 +41,44 @@ Let's each write what we are ready to commit to the team:
 * :green_apple: **Alexandru** :green_apple::
 * :green_apple: **Johanna** :green_apple:: I commit to work 4-6h a day this week until Friday and the week after until Wednesday. After that I will have to update my commitment depending on my other project. I will be gone the from Friday, 16th, at 5 pm until Sunday night. 
 
+### Group meeting #2:
 
+_participants: Johanna, Alexandru, and Alexandre_
 
+1. Review of the last week and progress assessment
 
+* :pizza: **Telegram** :pizza::
+  * implementation tested manually and seem fully operational, waiting to be tested under real conditions.
+  * implementation was delayed for different reasons _(mainly resolving issues on Freeboard and ThingSpeak)_, the implementation of the actual mechanism to send notifications to the Telegram bot and the implementation of the bot will be part of the next sprint.
+  * this delay pushed Alexandre to finish the sprint on Friday morning instead of Thursday night.
+
+* :green_apple: **Freeboard** :green_apple::
+
+We searched how to display the graph from Thingspeak, but I don't think it's possible because Freeboard is made to retrieve the data and process it himself, so the only thing I could do is take the JSON of the data sent on Thingspeak and plot the graph on Freeboard. We talked about it and maybe we should drop out Thingspeak and send the data directly to Freeboard. We found a plugin to plot nice graphs, we tried it and it worked well. Louise also made a CherryPy server and she managed to get the page on her phone, which was on the same Wi-Fi and using the local ip address of her computer. The server is not finished because it doesn't display well, She thinks the problem comes from the static routes to get the css file but she didn't manage to make it work properly.
+
+* :pizza: **Thingspeak** :pizza::
+
+No news on that!
+
+* :green_apple: **Message broker + Raspberry PI connector + Catalogs** :green_apple::
+
+Work in progress!
+
+* 💪 **Commitment** ✨: everybody is now committed to the project and ready to take ownership of their work! We now see eye to eye on this project and basic rules were reminded.
+
+2. Plan for the upcoming week
+
+The plan for this week is:
+* implementation:
+  * we decided to drop ThingSpeak: it seems to complicate our task and not adapted to our needs. Instead, a second Python PostProcess Engine will be implemented, it will act both as a subscriber and as a publisher. It will subscribe to the broker to topics about the different sensors _(temperature, humidity, umbrella status)_, process this data to have average values for the first two sensors and count the number of open umbrellas. It will be better suited to Freeboard, both in terms of communication and information processing. Implementation should be divided between Louise and Johanna.
+  * Telegram: the implementation should be completed
+  * Raspberry PI + Catalogs: the implementation should be completed
+* proposal: it needs to be updated with regard to what has been said this morning
+* videos: should be filmed during the week, Johanna offered to think about the videos and to organize the shooting of the videos
+* presentation: email should be sent to Pr. Patti to ask for the presentation, send him our updated proposal, ask about the accessibility of our web server _(if by anyone on the network or not, in that case, we will have to think about how to do it with CherryPy)_
+
+3. Today's tasks
+
+* Agree on new data format and on the MQTT topics
+* Continue implementation of our parts
+* Send email to Pr. Patti
