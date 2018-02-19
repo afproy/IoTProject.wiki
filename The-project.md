@@ -53,8 +53,8 @@ Emulation of the users and testing:
 5. Topic names
 
 I suggest topics along these lines:
-* /city/notifications/umbrellaID: for the rain warnings, in the messages will be needed the following information grouped together, user *chat_ID*, its location and the state of the umbrella
-* city/umbrellas/umbrellaID/(location | temperature | humidity | status): temperature around the umbrella, humidity around the umbrella, its state, open or closed
+* /city/umbrellaID/notifications: for the rain warnings, in the messages will be needed the following information grouped together, user *chat_ID*, its location and the state of the umbrella
+* city/umbrellaID/(location | temperature | humidity | status): temperature around the umbrella, humidity around the umbrella, its state, open or closed
 
 6. JSON format
 
