@@ -88,7 +88,9 @@
 
 1. :pizza: **Telegram**, edit by Alexandre :pizza::
 
-2. :green_apple: **Freeboard** :green_apple::
+2. :green_apple: **Freeboard**, edit by Louise :green_apple:: I fixed the problem with the css, now everything is loading perfectly. I looked how to save the dashboard configuration, I had 2 major issues: 
+1) The "save freeboard" button is not working, it is supposed to make a Post request, but this doesn't work. I looked online and some people said they have issues with Firefox and that it only worked with Google Chrome, so maybe the problem come from this, but I work on Ubuntu and I couldn't download Chrome to check.
+2) Then, I tried to load an already existing dashboard. This didn't went as expected because the datasource and the panel were created, but I still had to enter which kind of data and widget I wanted to use (but all the settings except that were already there). 
 
 3. :pizza: **Thingspeak** :pizza::
 
