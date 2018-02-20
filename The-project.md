@@ -57,8 +57,8 @@ I suggest topics along these lines:
 6. JSON format
 
 Format suggestion:
-* for the messages under /city/telegram/umbrellaID/notifications/: {"chat_ID": _ID_, "location": {"latitude": _lat_, "longitude": _long_}, "status": "_s_", "timestamp": "_ts_"}
-* for the messages under /city/freeboard/umbrellaID/sensors/
+* for the messages under /city/umbrellaID/notifications/: {"chat_ID": _ID_, "location": {"latitude": _lat_, "longitude": _long_}, "status": "_s_", "timestamp": "_ts_"}
+* for the messages under /city/umbrellaID/sensors/
   * under location/: {"latitude": _lat_, "longitude": _long_, "timestamp": "_ts_"}
   * under temperature/: {"value": _v_, "unit": "_u_", "timestamp": "_ts_"}
   * under humidity/: {"value": _v_, "unit": "_u_", "timestamp": "_ts_"}
