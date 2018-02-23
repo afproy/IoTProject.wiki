@@ -89,6 +89,16 @@ Freeboard consists of two main parts: the datasources and the widgets. The datas
   1. After registering on ThingSpeak and after setting up a channel, you will be able to access your channel via a specific API - ex: _https://api.thingspeak.com/channels/433595/feeds.json?api_key=O2YLCC8UG2MW2HGT&results=2_
   
   2. Configure Datasource as in the [link](https://c.radikal.ru/c00/1802/eb/7e71cf253799.png)
+
+  3. Configure Widget as Text [example](https://b.radikal.ru/b31/1802/1e/f544b03ba442.png)
+
+  4. Configure Widget as HTML [example](https://d.radikal.ru/d21/1802/f7/eb529b6e5a61.png)
+     In the HTML field you can integrate the frames of the plots provided by the ThingSpeak
+
+  5. Configure widget as Gauge [example](https://radikal.ru/lfp/c.radikal.ru/c12/1802/93/fdd64336b032.png/htm)
+
+  6. Final Configuration: [example](https://d.radikal.ru/d28/1802/a0/6b23f301861e.png). After configuration click **SAVE FREEBOARD** button.
+
       
 
 
