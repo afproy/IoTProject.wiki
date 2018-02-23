@@ -73,7 +73,7 @@ The payload has to be a JSON and it could be something like this: {"action": "no
 ### ThingSpeak 
 * Update 23/02 - ThingSpeak can be used both as a dashboard and as a post-process engine, since it provide a way of diplaying data and tools to process data.
 1. Use **MQTT** to send data to a channel [more info here](https://it.mathworks.com/help/thingspeak/publishtoachannelfeed.html)
-2. Use ThingSpeak API to provide a way to be access processed data through **REST** [info here](https://it.mathworks.com/help/thingspeak/rest-api.html). In our case, we use the API to make GET requests from _freeboard_ and to display data there.
+2. Use ThingSpeak API to provide a way to access processed data through **REST** [info here](https://it.mathworks.com/help/thingspeak/rest-api.html). In our case, we use the API to make GET requests from _freeboard_ and to display data there.
 
 
 ### Freeboard
