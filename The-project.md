@@ -81,6 +81,11 @@ Freeboard consists of two main parts: the datasources and the widgets. The datas
 * We will have to program a plugin for a new datasource, that gets information from ThingSpeak. In addition to that, there might be the necessity for a widget plugin to depict the received data in the correct way.
 * We will need to find a way on how to make our Freeboard available on our server and how to update it.
 
+3.  Update 23/02
+
+* Use chrome to build the dashboard, otherwise it will not be possible to save&download it!
+* 
+
 ### RainBot :rainbow::umbrella:: our Telegram bot
 
 1. Naming and creation
