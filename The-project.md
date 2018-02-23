@@ -83,8 +83,11 @@ Freeboard consists of two main parts: the datasources and the widgets. The datas
 
 3.  Update 23/02
 
-* Use chrome to build the dashboard, otherwise it will not be possible to save&download it!
-* 
+* Use chrome to build the dashboard, otherwise it will not be possible to save&download **.json** configuration!
+
+* Adding a JSON datasource using ThingSpeak API 
+  1. After registering on ThingSpeak and after setting up a channel, you will be able to access your channel via a specific API - ex: _https://api.thingspeak.com/channels/433595/feeds.json?api_key=O2YLCC8UG2MW2HGT&results=2_
+  2. 
 
 ### RainBot :rainbow::umbrella:: our Telegram bot
 
