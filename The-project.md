@@ -71,8 +71,8 @@ Using REST over HTTPS to make requests to the Telegram Bot, principally using **
 The payload has to be a JSON and it could be something like this: {"action": "notify", "user_ID": "chat_ID"}, since the **chat_ID** identifies the user in Telegram.
 
 ### ThingSpeak 
-    * Update 23/03 - ThingSpeak can be used both as a dashboard and as a post-process engine, since it provide a way of diplaying data and tools to process data.
-    1. Use MQTT to send data to a channel [more info here](https://it.mathworks.com/help/thingspeak/publishtoachannelfeed.html)
+*Update 23/03 - ThingSpeak can be used both as a dashboard and as a post-process engine, since it provide a way of diplaying data and tools to process data.
+1. Use MQTT to send data to a channel [more info here](https://it.mathworks.com/help/thingspeak/publishtoachannelfeed.html)
 
 ### Freeboard
 
