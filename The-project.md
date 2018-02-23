@@ -88,7 +88,7 @@ Freeboard consists of two main parts: the datasources and the widgets. The datas
 * Adding a JSON datasource using ThingSpeak API 
   1. After registering on ThingSpeak and after setting up a channel, you will be able to access your channel via a specific API - ex: _https://api.thingspeak.com/channels/433595/feeds.json?api_key=O2YLCC8UG2MW2HGT&results=2_
   
-  2. Configure Datasource as in the [image](https://c.radikal.ru/c00/1802/eb/7e71cf253799.png)
+  2. Configure Datasource as in the [link](https://c.radikal.ru/c00/1802/eb/7e71cf253799.png)
       
 
 
