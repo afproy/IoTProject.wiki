@@ -9,7 +9,7 @@ The **catalog** stores information about all the actors. It receives messages fr
  - The device/resorce has to make a **POST** request with the following body format:
 
     ```json 
-      {
+    {
 	"type": "device",
 	"deviceID": "RPI_1",
 	"URL": "myURL",
