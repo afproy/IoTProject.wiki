@@ -3,6 +3,32 @@
 ### Message Broker
 
 ### Umbrella Catalog
+The **catalog** stores information about all the actors. It receives messages from the actors and based on these messages it manages to register or to update a device/service
+* update 24/02
+ - The URL at which a device/service can register or update its own information is: http://0.0.0.0:8080/iamalive
+ - The device/resorce has to make a **POST** request with the following body format:
+`{
+	"type": "device",
+	"deviceID": "RPI_1",
+	"URL": "myURL",
+	"sensors": [{
+			"type": "temperature",
+			"unit": "C",
+			"value": 25
+		},
+		{
+			"type": "humidity",
+			"unit": "%",
+			"value": 40
+		},
+		{
+			"type": "button",
+			"unit": "open/closed",
+			"value": "open"
+		}
+	]
+}`
+
 
 ### Raspberry PI connector
 
