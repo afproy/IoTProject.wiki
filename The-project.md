@@ -6,7 +6,7 @@
 The **catalog** stores information about all the actors. It receives messages from the actors and based on these messages it manages to register or to update a device/service.
 * update 24/02
    - The URL at which a device/service can register or update its own information is: http://0.0.0.0:8080/iamalive
-   - The device/resorce has to make a **POST** request with the following body format:
+   - The device/resorce has to make a **POST** request with the following response:
 
     ```json 
     {
@@ -31,7 +31,7 @@ The **catalog** stores information about all the actors. It receives messages fr
 	]
     }
     ```
-* After the registration, a new field("last_update") will be added by the catalog to the received JSON, and it will store the data in the catalog file in the following format: 
+* After the registration, a new field("last_update") will be added by the catalog to the received JSON, and it will store the data in the catalog file and it will answer to the request with a message in the following format: 
 
     ```json
     Registered device with these data: {
