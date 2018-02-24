@@ -32,59 +32,60 @@ The **catalog** stores information about all the actors. It receives messages fr
     }
     ```
 * After the registration, a new field("last_update") will be added by the catalog to the received JSON, and it will store the data in the catalog file in the following format: 
-    ```
-Registered new device with these data: {
-    "URL": "myURL", 
-    "sensors": [
-        {
-            "type": "temperature", 
-            "value": 25, 
-            "unit": "C"
-        }, 
-        {
-            "type": "humidity", 
-            "value": 40, 
-            "unit": "%"
-        }, 
-        {
-            "type": "button", 
-            "value": "open", 
-            "unit": "open/closed"
-        }
-    ], 
-    "type": "device", 
-    "deviceID": "RPI_1", 
-    "last_update": "2018-02-24 17:50:02"
-} 
-    ```
+
+` Registered new device with these data: {`
+     `"URL": "myURL", `
+     `"sensors": [`
+         `{`
+             `"type": "temperature", `
+             `"value": 25, `
+             `"unit": "C"`
+         `}, `
+         `{`
+             `"type": "humidity", `
+             `"value": 40, `
+             `"unit": "%"`
+         `}, `
+         `{`
+             `"type": "button", `
+             `"value": "open", `
+             `"unit": "open/closed"`
+         `}`
+     `], `
+    `"type": "device", `
+    `"deviceID": "RPI_1", `
+    `"last_update": "2018-02-24 17:50:02"`
+`} `
+
 * When a device/resoruce wants to update its information, it will send the JSON in the same format and it will receive the following answer: 
 
-   ```
-Updated device with these data: {
-    "URL": "myURL", 
-    "sensors": [
-        {
-            "type": "temperature", 
-            "value": 25, 
-            "unit": "C"
-        }, 
-        {
-            "type": "humidity", 
-            "value": 40, 
-            "unit": "%"
-        }, 
-        {
-            "type": "button", 
-            "value": "open", 
-            "unit": "open/closed"
-        }
-    ], 
-    "type": "device", 
-    "deviceID": "RPI_1", 
-    "last_update": "2018-02-24 17:54:42"
-} 
-```
-As you can notice, the "last_update" has changed.
+`Updated device with these data: {`
+    `"URL": "myURL", `
+    `"sensors": [`
+        `{`
+            `"type": "temperature", `
+            `"value": 25, `
+            `"unit": "C"`
+        `}, `
+        `{`
+            `"type": "humidity", `
+            `"value": 40, `
+            `"unit": "%"`
+        `}, `
+        `{`
+            `"type": "button", `
+            `"value": "open", `
+            `"unit": "open/closed"`
+        `}`
+    `], `
+    `"type": "device", `
+    `"deviceID": "RPI_1", `
+    `"last_update": "2018-02-24 17:54:42"`
+`} `
+
+
+  As you can notice, the "last_update" has changed.
+
 ### Raspberry PI connector
 
 ### Fboard postprocess engine
