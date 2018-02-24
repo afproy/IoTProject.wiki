@@ -31,7 +31,7 @@ The **catalog** stores information about all the actors. It receives messages fr
 	]
     }
     ```
-   - After the registration, a new field("last_update") will be added by the catalog to the received JSON, and it will store the data in the catalog file and it will answer to the request with a message in the following format: 
+   - **REGISTRATION** - After the registration, a new field("last_update") will be added by the catalog to the received JSON, and it will store the data in the catalog file and it will answer to the request with a message in the following format: 
 
     ```json
     Registered device with these data: {
@@ -60,7 +60,7 @@ The **catalog** stores information about all the actors. It receives messages fr
     ```
  
 
-   - When a device/resoruce wants to update its information, it will send the JSON in the same format and it will receive the following answer: 
+   - **UPDATE** - When a device/resoruce wants to update its information, it will send the JSON in the same format and it will receive the following answer: 
 
     ```json
     Updated device with these data: {
