@@ -59,7 +59,7 @@ Registered new device with these data: {
     ```
 * When a device/resoruce wants to update its information, it will send the JSON in the same format and it will receive the following answer: 
 
-    ```
+   ```
 Updated device with these data: {
     "URL": "myURL", 
     "sensors": [
@@ -83,7 +83,7 @@ Updated device with these data: {
     "deviceID": "RPI_1", 
     "last_update": "2018-02-24 17:54:42"
 } 
-    ```
+```
 As you can notice, the "last_update" has changed.
 ### Raspberry PI connector
 
