@@ -7,6 +7,7 @@ The **catalog** stores information about all the actors. It receives messages fr
 * update 24/02
  - The URL at which a device/service can register or update its own information is: http://0.0.0.0:8080/iamalive
  - The device/resorce has to make a **POST** request with the following body format:
+
     `{
 	"type": "device",
 	"deviceID": "RPI_1",
@@ -27,7 +28,7 @@ The **catalog** stores information about all the actors. It receives messages fr
 			"value": "open"
 		}
 	]
-}`
+    }`
 
 
 
