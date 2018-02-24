@@ -34,7 +34,7 @@ The **catalog** stores information about all the actors. It receives messages fr
 * After the registration, a new field("last_update") will be added by the catalog to the received JSON, and it will store the data in the catalog file in the following format: 
 
     ```
-Registered device with these data: {
+    Registered device with these data: {
     "URL": "myURL", 
     "sensors": [
         {
@@ -56,14 +56,14 @@ Registered device with these data: {
     "type": "device", 
     "deviceID": "RPI_1", 
     "last_update": "2018-02-24 17:54:42"
-} 
+    } 
     ```
  
 
 * When a device/resoruce wants to update its information, it will send the JSON in the same format and it will receive the following answer: 
 
     ```
-Updated device with these data: {
+    Updated device with these data: {
     "URL": "myURL", 
     "sensors": [
         {
@@ -85,7 +85,7 @@ Updated device with these data: {
     "type": "device", 
     "deviceID": "RPI_1", 
     "last_update": "2018-02-24 18:05:03"
-} 
+    } 
     ```
 
 
