@@ -119,7 +119,7 @@ The microservice should restrict itself to dividing the city into a grid, mappin
 4. API
 
 The microservice will be developed in an OOP approach, therefore it will exhibit the following classes:
-* **PyPPEMQTT**: MQTT Subscriber, subscribes to the broker to get information about the umbrellas
+* **launch_tgram_pp**: MQTT Subscriber, subscribes to the broker to get information about the umbrellas
 * **CityManager**: main class, it is the one holding the MQTT client and which gets notified when the client receives the _on_message()_ callbacks. It commands the city to update the position of its users and in return knows when to send notifications to the Telegram bot.
 * **User**: represents a user, a user is defined by his chat_ID _(from Telegram)_ and his location _(also provided by Telegram)_. It also has the status of its umbrella, open or closed.
 * **Settlement**: superclass representing a settlement _(geographical area)_ of human beings, defined by two points: one in the left-upper hand corner of the map of the city, one in the right-bottom hand corner of the map of the settlement. Provides a way to check whether a pair of coordinates belongs to it through its method _isWithin()_.
@@ -128,7 +128,7 @@ The microservice will be developed in an OOP approach, therefore it will exhibit
 * **NotWithinAreaException**: aims to be raised in case the location of the user is not within the city that is managed, for the moment when raised it is caught and just logged, but it can be changed in the future.
 
 Main script:
-* PyPPEngine: instantiates a **CityManager**, starts it and subscribes to the notifications topic and then runs indefinitely.
+* launch_tgram_pp.py: instantiates a **CityManager**, starts it and subscribes to the notifications topic and then runs indefinitely.
 
 Emulation of the users and testing:
 * **MyPublisher**: implements a simple MQTT publisher.
@@ -204,7 +204,10 @@ Our bot has been created with the help of the **BotFather**. Its name is _RainBo
 
 2. The implementation of **RainBot**
 
-To be continued...
+The implementation of our Telegram bot microservice follows an OOP approach and it is split amongst the following classes and scripts:
+* **launch_bot.py**: to start the bot
+* **BotManager**: has a subscriber to the messages published by the dedicated postprocess engine and an instance of our bot
+* **RainBot**: it is our bot, it is the point of contact and interaction with our users
 
 ## How they work together
 
