@@ -100,7 +100,7 @@
 
 1. :pizza: **Telegram**, edit by Alexandre :pizza::
 
-2. :green_apple: **Freeboard** :green_apple::
+2. :green_apple: **Freeboard**, edit Johanna :green_apple:: I developed a python post processing engine to feed data to Freeboard via MQTT. It includes an adapter that implements a publisher and subscriber at the same time. It is implemented to receive data from the umbrellas about humidity, temperature and the status of the umbrella. It publishes information about the number of open umbrellas constantly, as well as an average of temperature and humidity hourly and daily. The JSON format for temperature and humidity was established to make it readable for the Highcharts Plugin of Freeboard, while the number of umbrellas was supposed to be depicted in a gauge. While testing a bug was identified. Seemingly the Subscriber never receives information about temperature etc. and thus is not able to make any calculations.
 
 3. :pizza: **Thingspeak** :pizza::
 
@@ -110,12 +110,17 @@
 
 1. :pizza: **Telegram**, edit by Alexandre :pizza::
 
-2. :green_apple: **Freeboard** :green_apple::
-
+2. :green_apple: **Freeboard**, edit by Johanna :green_apple:: 
+**Fboard post processing engine**:
+-The MQTT Plugin for Freeboard does not work. After trying different Brokers, with and without websockets and even a local broker, it still is not working. Due to that and the bug in post processing engine, it will not be used after all.
 3. :pizza: **Thingspeak** :pizza::
 
 4. :green_apple: **Message broker + Raspberry PI connector + Catalogs** :green_apple::
 
 ## Sprint 3: shooting the videos :movie_camera: 
+
+1. 🍏 **Promo video**, edit by Johanna 🍏:
+- shooting the scenes on Friday 23rd with Alexandre
+- cutting the movie on Sunday 25th
 
 ## Sprint 4: preparing the oral discussion :confetti_ball: 
