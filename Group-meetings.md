@@ -82,3 +82,24 @@ The plan for this week is:
 * Agree on new data format and on the MQTT topics
 * Continue implementation of our parts
 * Send email to Pr. Patti
+
+### Group meeting #3: - 27.07
+_participants: Johanna, Alexandru, Luca, and Alexandre_
+
+intro,,,,,
+
+
+## Tasks:
+
+# 1. Adapt actors for received requirements
+# 2. Check _looping_ in getNextActorRequirements
+# 3. Verify os.path and agree on a final folder structure
+# 4. Freeboard running on cherrypy and testing with ThingSpeak
+# 5. Implement RPI conn. in PC and RPI versions
+# 6. Demo video
+# 7. Presentation
+# 8. Update wiki for each actor in working working version
+# 9. Format the source code for final commit
+# 6. 
+
+
