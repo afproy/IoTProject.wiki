@@ -100,7 +100,7 @@ The plan is to finish everything until 7-8 PM on 04.03.2018(Sunday) and to send 
 ### 5. Implement RPI conn. in PC and RPI versions
 ### 6. Demo video
 ### 7. Presentation
-    The presentation should be done in a way that we are presenting to sombedy that does not know anything about our project. So, we have to inlude in the presentation everything, the motivations of the idea, the architecture of the platform, the implementation, and of course, the obtained results. 
+The presentation should be done in a way that we are presenting to sombedy that does not know anything about our project. So, we have to inlude in the presentation everything, the motivations of the idea, the architecture of the platform, the implementation, and of course, the obtained results. 
 Also durng the presentation we should speak about the problems we encountered during the project implementation and the way we solved them
 ### 8. Update wiki for each actor in working working version
 ### 9. Format the source code for final commit
