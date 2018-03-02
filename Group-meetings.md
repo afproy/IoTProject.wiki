@@ -86,7 +86,7 @@ The plan for this week is:
 ### Group meeting #3: - 27.07
 _participants: Johanna, Alexandru, Luca, and Alexandre_
 
-This is our last sprint, after finishing the tasks that are listed below, we should not modify anything related to the project. After the discussion with Pr. Patti, we agreed for presenting our project on **08.03.2018** at **11:00**.
+This is our last sprint. After finishing the tasks that are listed below, we should not modify anything related to the project. After the discussion with Pr. Patti, we agreed for presenting our project on **08.03.2018** at **11:00**.
 
 The plan is to finish everything until 7-8 PM on 04.03.2018(Sunday) and to send the link with source code for verification and the videos. 
 
@@ -100,6 +100,8 @@ The plan is to finish everything until 7-8 PM on 04.03.2018(Sunday) and to send 
 ### 5. Implement RPI conn. in PC and RPI versions
 ### 6. Demo video
 ### 7. Presentation
+    The presentation should be done in a way that we are presenting to sombedy that does not know anything about our project. So, we have to inlude in the presentation everything, the motivations of the idea, the architecture of the platform, the implementation, and of course, the obtained results. 
+Also durng the presentation we should speak about the problems we encountered during the project implementation and the way we solved them
 ### 8. Update wiki for each actor in working working version
 ### 9. Format the source code for final commit
 
