@@ -86,7 +86,9 @@ The plan for this week is:
 ### Group meeting #3: - 27.07
 _participants: Johanna, Alexandru, Luca, and Alexandre_
 
-intro,,,,,
+This is our last sprint, after finishing the tasks that are listed below, we should not modify anything related to the project. After the discussion with Pr. Patti, we agreed for presenting our project on **08.03.2018** at **11:00**.
+
+The plan is to finish everything until 7-8 PM on 04.03.2018(Sunday) and to send the link with source code for verification and the videos. 
 
 
 ## Tasks:
