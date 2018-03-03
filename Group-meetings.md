@@ -83,7 +83,7 @@ The plan for this week is:
 * Continue implementation of our parts
 * Send email to Pr. Patti
 
-### Group meeting #3: - 27.07
+### Group meeting #3: - 27.02
 _participants: Johanna, Alexandru, Luca, and Alexandre_
 
 This is our last sprint. After finishing the tasks that are listed below, we should not modify anything related to the project. After the discussion with Pr. Patti, we agreed for presenting our project on **08.03.2018** at **11:00**.
