@@ -204,10 +204,17 @@ Our bot has been created with the help of the **BotFather**. Its name is _RainBo
 
 2. The implementation of **RainBot**
 
+Requirements:
+* telegram
+* python-telegram-bot
+* emoji
+
 The implementation of our Telegram bot microservice follows an OOP approach and it is split amongst the following classes and scripts:
 * **launch_bot.py**: to start the bot
 * **BotManager**: has a subscriber to the messages published by the dedicated postprocess engine and an instance of our bot
 * **RainBot**: it is our bot, it is the point of contact and interaction with our users
+* **User**: to represent a user
+* **Umbrella**: to represent the umbrella of a user, this class is in charge to communicate to the raspberry PI to pair the chat_ID to the umbrella and then to send/update the location of our user
 
 ## How they work together
 
