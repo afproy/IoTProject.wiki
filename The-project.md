@@ -2,9 +2,11 @@
 
 ### Message Broker
 1. test.mosquitto.org
-    ```json 
-    mosquitto_sub -h test.mosquitto.org -p 1883 -t /Turin/504734470/notifications
+
+    `mosquitto_sub -h test.mosquitto.org -p 1883 -t /Turin/504734470/notifications`
     when the button is **not pressed** you will receive the following JSON
+    ```json 
+
     {
 	"status": "closed",
 	"location": {
