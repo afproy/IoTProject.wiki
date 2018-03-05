@@ -2,6 +2,12 @@
 
 ### Message Broker
 1. test.mosquitto.org
+    ```json 
+mosquitto_sub -h test.mosquitto.org -p 1883 -t /Turin/504734470/notifications
+{"status": "closed", "location": {"latitude": 45.079298, "longitude": 7.65357}, "chatID": 504734470}
+{"status": "open", "location": {"latitude": 45.079298, "longitude": 7.65357}, "chatID": 504734470}
+    ```
+
 2. iot.eclipse.org
 
 ### Umbrella Catalog
