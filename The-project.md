@@ -4,7 +4,7 @@
 1. test.mosquitto.org
 
     `mosquitto_sub -h test.mosquitto.org -p 1883 -t /Turin/504734470/notifications`
-    when the button is **not pressed** you will receive the following JSON
+    when the button is **not pressed** you will receive the following JSON:
     ```json 
     {
 	"status": "closed",
@@ -16,7 +16,7 @@
     }
     ```
 
-    when the button is **pressed** you will receive the following JSON
+    when the button is **pressed** you will receive the following JSON:
     ```json 
     {
 	"status": "open",
