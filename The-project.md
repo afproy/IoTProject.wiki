@@ -30,6 +30,24 @@
     ```
 * **Testing the broker for _ThingSpeak pp.engine_.**
 
+    `mosquitto_sub -h test.mosquitto.org -p 1883 -t /Turin/+/sensors/#`
+    when the button is **pressed** you will receive the following JSON messages:
+    ```json 
+    {
+	"type": "temperature",
+	"value": 20,
+	"unit": "C"
+    }
+    ```
+
+    ```json 
+    {
+	"type": "humidity",
+	"value": 10,
+	"unit": "%"
+    }
+    ```
+
 2. _iot.eclipse.org_
 
 ### Umbrella Catalog
