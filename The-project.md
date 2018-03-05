@@ -1,6 +1,8 @@
 ## Main components
 
 ### Message Broker
+1. test.mosquitto.org
+2. iot.eclipse.org
 
 ### Umbrella Catalog
 The **catalog** stores information about all the actors. It receives messages from the actors and based on these messages it manages to register or to update a device/service.
