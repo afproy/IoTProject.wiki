@@ -6,7 +6,6 @@
     `mosquitto_sub -h test.mosquitto.org -p 1883 -t /Turin/504734470/notifications`
     when the button is **not pressed** you will receive the following JSON
     ```json 
-
     {
 	"status": "closed",
 	"location": {
@@ -15,8 +14,10 @@
 	},
 	"chatID": 504734470
     }
+    ```
 
     when the button is **pressed** you will receive the following JSON
+    ```json 
     {
 	"status": "open",
 	"location": {
