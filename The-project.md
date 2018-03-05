@@ -11,7 +11,7 @@
 		"longitude": 7.65357
 	},
 	"chatID": 504734470
-}
+    }
     {
 	"status": "open",
 	"location": {
@@ -19,7 +19,7 @@
 		"longitude": 7.65357
 	},
 	"chatID": 504734470
-}
+    }
     ```
 
 2. iot.eclipse.org
