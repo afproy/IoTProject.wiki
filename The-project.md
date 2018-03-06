@@ -319,7 +319,7 @@ In this moment, you have to search in telegram **@TheRainBot**
 
    `python3 demo_script.py`
 
-   By running this script, 16 users with their umbrella open will be placed in the city. One user in each neighborhood, and the propmpt will ask you what to do with the following 16. 
+   By running this script, 16 users with their umbrella open will be placed in the city. One user in each neighborhood, and the propmpt will ask you what to do with the next 16. 
 
    The following message will be printed when you run it:
    _Welcome to the demo! Umbrellas 0 to 15 have been placed in each of the 16 neighborhoods composing the grid that  represents Turin. You can now play with the following commands:_
@@ -329,6 +329,10 @@ In this moment, you have to search in telegram **@TheRainBot**
    - 'end' to end the demo.
    ```
    
+   By pressing '0', one more user will be placed in each neighborhood with the umbrella 'closed'
+   By pressing '1', the status for the umbrella will change into 'open' for all the users and you should recieve a notification from the telegram bot.
+
+
 
 
 * **Raspberry Pi Vesion**
