@@ -300,6 +300,8 @@ The implementation of our Telegram bot microservice follows an OOP approach and 
 
    `python fb_server.py`
 
+--------------------------------------------------------------------------------------
+
 Now all the actors are registered to the catalog and are ready to operate.
 
 In this moment, you have to search in telegram **@TheRainBot**
