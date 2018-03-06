@@ -304,7 +304,7 @@ The implementation of our Telegram bot microservice follows an OOP approach and 
 
 Now all the actors are registered to the catalog and are ready to operate.
 
-In this moment, you have to search in telegram **@TheRainBot**
+In this moment, you have to search in _telegram_: **@TheRainBot**
 
 1. Start the bot by writing the following command in the chat
 
