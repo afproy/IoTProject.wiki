@@ -304,4 +304,15 @@ Now all the actors are registered to the catalog and are ready to operate.
 
 In this moment, you have to search in telegram **@TheRainBot**
 
+1. Start the bot by writing the following command in the chat
+
+   `/start`
+
+2. Provide the ID of the Umbrella(_in our case is RPI_1_) by writing this in the chat:
+
+   `RPI_1`
+
+3. Share your location(_You should be in Turin)_ by tapping on the button **send my location** button.
+
+
 * **Raspberry Pi Vesion**
