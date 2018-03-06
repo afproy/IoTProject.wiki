@@ -312,7 +312,22 @@ In this moment, you have to search in telegram **@TheRainBot**
 
    `RPI_1`
 
-3. Share your location(_You should be in Turin)_ by tapping on the button **send my location** button.
+3. Share your location(_You should be in Turin)_ by tapping on the button **send my location**.
+
+4. Emulate some open umbrellas in the city.
+   In the folder **/IoTProject/src/postprocess/tgram_pp/tests** write the following command in terminal:
+
+   `python3 demo_script.py`
+
+   By running this script, 16 users with their umbrella open will be placed in the city. One user in each neighborhood, and the propmpt will ask you what to do with the following 16. 
+
+   ```
+   Welcome to the demo! Umbrellas 0 to 15 have been placed in each of the 16 neighborhoods composing the grid that  represents Turin. You can now play with the following commands:
+   - '0' to close umbrellas 16 to 31,
+   - '1' to open them,
+   - 'end' to end the demo.
+   ```
+   
 
 
 * **Raspberry Pi Vesion**
