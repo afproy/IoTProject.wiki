@@ -291,13 +291,17 @@ The implementation of our Telegram bot microservice follows an OOP approach and 
    `python3 launch_tgram_pp.py`
 
 5. run the telegram bot
-   in the folder **/IoTProject/src/interface/telegram_bot** write the following commandin terminal:
+   in the folder **/IoTProject/src/interface/telegram_bot** write the following command in terminal:
 
     `python3 launch_bot.py `
 
 6. run the cherrypy server
-   in the folder **/IoTProject/src/freeboard** write the following commandin terminal:
+   in the folder **/IoTProject/src/freeboard** write the following command in terminal:
 
    `python fb_server.py`
+
+Now all the actors are registered to the catalog and are ready to operate.
+
+In this moment, you have to search in telegram **@TheRainBot**
 
 * **Raspberry Pi Vesion**
