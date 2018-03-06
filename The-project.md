@@ -270,7 +270,7 @@ The implementation of our Telegram bot microservice follows an OOP approach and 
 
 ## How to run it
 
-* **PC version**
+* #**PC version**
 1. Clone the repository
 
    `git clone https://github.com/afproy/IoTProject.git`
@@ -363,4 +363,4 @@ If you write 1 in the prompt -> the umbrella is open, and the status and locatio
 
 --------------------------------------------------------------------------------------
 
-* **Raspberry Pi Vesion**
+* #**Raspberry Pi Vesion**
