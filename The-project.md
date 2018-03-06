@@ -352,7 +352,9 @@ In this moment, you have to search in _telegram_: **@TheRainBot**
 3. click on LOAD FREEBOARD and select **Ths_final.json** from **/IoTProject/src/freeboard/freeboard/examples**
 
 4. In order to visualize the data, we should open our umbrella otherwise the data is not relevant if the umbrella is clossed. So, on the terminal on which you are running rpi_connector.py, the prompt is waiting for the state of the button. 
+
 If you write 0 in the prompt -> the umbrella is still closed and we are not sending any data about the sensors, we are sending only the status of the umbrella and the location to the telegram post-process engine.
+
 If you write 1 in the prompt -> the umbrella is open, and the status and location are published to the telegram post-process engine and the temperature and humidity to the thingspeak adaptor. After a while, the data should be visible on the dashboard. 
 
 --------------------------------------------------------------------------------------
