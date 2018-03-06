@@ -300,6 +300,11 @@ The implementation of our Telegram bot microservice follows an OOP approach and 
 
    `python fb_server.py`
 
+   remeber the host and the port on which the server has started, this will be needed later. You can find it just after it starts to operate by searching in terminal this message: 
+   
+   `ENGINE Serving on http://0.0.0.0:8088`
+
+
 --------------------------------------------------------------------------------------
 
 Now all the actors are registered to the catalog and are ready to operate.
@@ -333,6 +338,18 @@ In this moment, you have to search in _telegram_: **@TheRainBot**
    
    By pressing '0', one more user will be placed in each neighborhood with the umbrella 'closed'
    By pressing '1', the status for the umbrella will change into 'open' for all the users and you should recieve a notification from the telegram bot.
+
+
+--------------------------------------------------------------------------------------
+
+Visualising the data on **freeboad**:
+
+1. open a browser and use the addres that we mentioned in step 6 when we initialized the actors.
+2. access the webpage at the following address:
+
+   `http://0.0.0.0:8088/index.html`
+
+3. click on LOAD FREEBOARD and select **Ths_final.json** from **/IoTProject/src/freeboard/freeboard/examples**
 
 
 
