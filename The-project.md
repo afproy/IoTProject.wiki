@@ -272,26 +272,32 @@ The implementation of our Telegram bot microservice follows an OOP approach and 
 
 * **PC version**
 1. Clone the repository
+
    `git clone https://github.com/afproy/IoTProject.git`
 
 2. run the catalog
    in the folder _/IoTProject/src/catalog_ write the following command in terminal:
+
    `python catv1.py`
 
 3. run thingspeak adaptor
    in the folder _/IoTProject/src/postprocess/ts_pp_ write the following command in terminal:
-   python thingspeak_adaptor.py
+
+   `python thingspeak_adaptor.py`
 
 4. run telegram post-process engine
    in the folder _/IoTProject/src/postprocess/tgram_pp_ write the following command in terminal:
+
    `python3 launch_tgram_pp.py`
 
 5. run the telegram bot
    in the folder _/IoTProject/src/interface/telegram_bot_ write the following commandin terminal:
+
     `python3 launch_bot.py `
 
 6. run the cherrypy server
    in the folder _/IoTProject/src/freeboard_ write the following commandin terminal:
+
    `python fb_server.py`
 
 * **Raspberry Pi Vesion**
