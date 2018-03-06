@@ -304,6 +304,10 @@ The implementation of our Telegram bot microservice follows an OOP approach and 
    
    `ENGINE Serving on http://0.0.0.0:8088`
 
+7. run the raspberry pi connector
+in the folder **/IoTProject/src/rpi_connector/** write the following command in terminal:
+
+   `python rpi_connector.py`
 
 --------------------------------------------------------------------------------------
 
