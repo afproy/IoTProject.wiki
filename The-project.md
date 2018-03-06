@@ -321,8 +321,9 @@ In this moment, you have to search in telegram **@TheRainBot**
 
    By running this script, 16 users with their umbrella open will be placed in the city. One user in each neighborhood, and the propmpt will ask you what to do with the following 16. 
 
+   The following message will be printed when you run it:
+   _Welcome to the demo! Umbrellas 0 to 15 have been placed in each of the 16 neighborhoods composing the grid that  represents Turin. You can now play with the following commands:_
    ```
-   Welcome to the demo! Umbrellas 0 to 15 have been placed in each of the 16 neighborhoods composing the grid that  represents Turin. You can now play with the following commands:
    - '0' to close umbrellas 16 to 31,
    - '1' to open them,
    - 'end' to end the demo.
