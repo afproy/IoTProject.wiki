@@ -278,34 +278,34 @@ The implementation of our Telegram bot microservice follows an OOP approach and 
 2. run the catalog
    in the folder **/IoTProject/src/catalog** write the following command in terminal:
 
-   `python catv1.py`
+   `python2 catv1.py`
 
-3. run thingspeak adaptor
+3. run ThingSpeak adaptor
    in the folder **/IoTProject/src/postprocess/ts_pp** write the following command in terminal:
 
-   `python thingspeak_adaptor.py`
+   `python2 thingspeak_adaptor.py`
 
-4. run telegram post-process engine
+4. run Telegram post-process engine
    in the folder **/IoTProject/src/postprocess/tgram_pp** write the following command in terminal:
 
    `python3 launch_tgram_pp.py`
 
-5. run the telegram bot
+5. run the Telegram bot
    in the folder **/IoTProject/src/interface/telegram_bot** write the following command in terminal:
 
     `python3 launch_bot.py `
 
-6. run the cherrypy server
+6. run the CherryPy server for the Freeboard dashboard
    in the folder **/IoTProject/src/freeboard** write the following command in terminal:
 
-   `python fb_server.py`
+   `python2 fb_server.py`
 
-   remeber the host and the port on which the server has started, this will be needed later. You can find it just after it starts to operate by searching in terminal this message: 
+   remember the host and the port on which the server has started, this will be needed later. You can find it just after it starts to operate by searching in the terminal for this message: 
    
    `ENGINE Serving on http://0.0.0.0:8088`
 
-7. run the raspberry pi connector
-in the folder **/IoTProject/src/rpi_connector/** write the following command in terminal:
+7. run the Raspberry Pi connector
+in the folder **/IoTProject/src/rpi_connector/** write the following command in the terminal:
 
    `python rpi_connector.py`
 
@@ -313,27 +313,27 @@ in the folder **/IoTProject/src/rpi_connector/** write the following command in 
 
 Now all the actors are registered to the catalog and are ready to operate.
 
-In this moment, you have to search in _telegram_: **@TheRainBot**
+At this moment, you have to search in _telegram_: **@TheRainBot**
 
 1. Start the bot by writing the following command in the chat
 
    `/start`
 
-2. Provide the ID of the Umbrella(_in our case is RPI_1_) by writing this in the chat:
+2. Provide the ID of the Umbrella _(in our case is RPI_1)_ by writing this in the chat:
 
    `RPI_1`
 
-3. Share your location(_You should be in Turin)_ by tapping on the button **send my location**.
+3. Share your location _(You should be in Turin)_ by tapping on the button **send my location**.
 
 4. Emulate some open umbrellas in the city.
-   In the folder **/IoTProject/src/postprocess/tgram_pp/tests** write the following command in terminal:
+   In the folder **/IoTProject/src/postprocess/tgram_pp/tests** write the following command in the terminal:
 
    `python3 demo_script.py`
 
-   By running this script, 16 users with their umbrella open will be placed in the city. One user in each neighborhood, and the propmpt will ask you what to do with the next 16. 
+   By running this script, 16 users with their umbrella open will be placed in the city. One user per neighborhood _(artificially created to represent city and map users)_, and the prompt will ask you what to do with the next 16. 
 
    The following message will be printed when you run it:
-   _Welcome to the demo! Umbrellas 0 to 15 have been placed in each of the 16 neighborhoods composing the grid that  represents Turin. You can now play with the following commands:_
+   _Welcome to the demo! Umbrellas 0 to 15 have been placed in each of the 16 neighborhoods composing the grid that represents Turin. You can now play with the following commands:_
    ```
    - '0' to close umbrellas 16 to 31,
    - '1' to open them,
@@ -341,25 +341,25 @@ In this moment, you have to search in _telegram_: **@TheRainBot**
    ```
    
    By pressing '0', one more user will be placed in each neighborhood with the umbrella 'closed'
-   By pressing '1', the status for the umbrella will change into 'open' for all the users and you should recieve a notification from the telegram bot.
+   By pressing '1', the status for the umbrella will change into 'open' for all the users and you should receive a notification from the RainBot on your Telegram conversation with the bot.
 
 
 --------------------------------------------------------------------------------------
 
 - Visualising the data on **freeboad**:
 
-1. open a browser and use the addres that we mentioned in step 6 when we initialized the actors.
+1. open a browser and use the address that we mentioned in step 6 when we initialized the actors.
 2. access the webpage at the following address:
 
    `http://0.0.0.0:8088/index.html`
 
 3. click on LOAD FREEBOARD and select **Ths_final.json** from **/IoTProject/src/freeboard/freeboard/examples**
 
-4. In order to visualize the data, we should open our umbrella otherwise the data is not relevant if the umbrella is clossed. So, on the terminal on which you are running rpi_connector.py, the prompt is waiting for the state of the button. 
+4. In order to visualize the data, we should open our umbrella otherwise the data is not relevant. So, on the terminal on which you are running rpi_connector.py, the prompt is waiting for the state of the button. 
 
-If you write 0 in the prompt -> the umbrella is still closed and we are not sending any data about the sensors, we are sending only the status of the umbrella and the location to the telegram post-process engine.
+If you write 0 in the prompt -> the umbrella is still closed and we are not sending any data about the sensors, we are sending only the status of the umbrella and the location to the Telegram post-process engine.
 
-If you write 1 in the prompt -> the umbrella is open, and the status and location are published to the telegram post-process engine and the temperature and humidity to the thingspeak adaptor. After a while, the data should be visible on the dashboard. 
+If you write 1 in the prompt -> the umbrella is open, and the status and location are published to the Telegram post-process engine and the temperature and humidity to the ThingSpeak adaptor. After a while, the data should be visible on the dashboard. 
 
 --------------------------------------------------------------------------------------
 
