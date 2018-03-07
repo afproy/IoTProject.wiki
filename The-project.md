@@ -346,7 +346,7 @@ At this moment, you have to search in _telegram_: **@TheRainBot**
 
 --------------------------------------------------------------------------------------
 
-- Visualising the data on **freeboad**:
+- Visualising the data on **Freeboad**:
 
 1. open a browser and use the address that we mentioned in step 6 when we initialized the actors.
 2. access the webpage at the following address:
