@@ -369,4 +369,4 @@ If you write 1 in the prompt -> the umbrella is open, and the status and locatio
 
 --------------------------------------------------------------------------------------
 
-* #**Raspberry Pi Vesion**
+* #**Raspberry Pi Version**
