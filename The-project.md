@@ -36,16 +36,14 @@
     when the button is **pressed** you will receive the following JSON messages:
     ```json 
     {
-	    {
-            "temperature": {
-                            "value": 20
-	                    "unit": "C"
-                           },
-            "humidity": {
-                            "value": 40
-	                    "unit": "%"
-                           }
-           }
+  	"temperature": {
+  		"value": 20,
+  		"unit": "C"
+  	},
+  	"humidity": {
+  		"value": 40,
+  		"unit": "%"
+  	}
     }
 
     {
