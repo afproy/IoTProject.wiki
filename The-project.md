@@ -39,11 +39,11 @@
   	"temperature": {
   		"value": 20,
   		"unit": "C"
-  	},
+  	        },
   	"humidity": {
   		"value": 40,
   		"unit": "%"
-  	}
+  	        }
     }
 
 
